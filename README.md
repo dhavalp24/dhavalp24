@@ -1,19 +1,59 @@
-<a href="https://www.linkedin.com/in/dhaval9411/"><img src="hero.svg" alt="Hi, I'm Dhaval Patel, UI/UX designer and front-end developer. Open to freelance." width="100%"></a>
+<a name="top"><img src="hero.svg" alt="Dhaval Patel, UI/UX designer and front-end developer in Ahmedabad. 13+ years designing, 20+ products designed." width="100%"></a>
 
-<img src="about.svg" alt="About me: 13+ years designing, 20+ products, 2 LMS platforms. Project Lead, UI/UX and Development at Ozami Technologies, Ahmedabad. BCA, Gujarat University." width="100%">
+I've been designing for the web since 2012. At iGex Solutions I led UI/UX for eleven years, taking web apps, SaaS dashboards, learning platforms, online stores and mobile apps from rough wireframe to the Figma file developers build from.
 
-<img src="h-skills.svg" alt="Technologies I work with" width="100%">
-<img src="stack.svg" alt="Technologies: JavaScript, React, HTML5, CSS3, Tailwind, Bootstrap, Sass, PHP, Laravel, Node.js, WordPress, Shopify, Flutter, MySQL, MongoDB, Firebase, Figma, Photoshop, Illustrator" width="100%">
+I'm now project lead for UI/UX and development at [Ozami Technologies](https://www.ozami.com.au/), an Australian company I work with remotely. I talk to clients, plan the work, design it, and stay on through the front-end so what ships matches what we agreed.
 
-<img src="h-projects.svg" alt="Some of my recent work" width="100%">
-<p align="center">
-  <a href="https://wpschoolpress.com/"><img src="card-schoolpress.svg" alt="WPSchoolPress website" width="32.5%"></a>
-  <a href="https://wordpress.org/plugins/ozami-ai-chatbot/"><img src="card-chatbot.svg" alt="Ozami AI Chatbot WordPress plugin" width="32.5%"></a>
-  <a href="https://www.ozami.com.au/"><img src="card-ozami.svg" alt="Ozami Technologies website" width="32.5%"></a>
-</p>
+I studied computer applications (BCA) at Gujarat University.
 
-<img src="experience.svg" alt="Experience, achievements and education" width="100%">
+## Selected work
 
-<img src="activity.svg" alt="My GitHub contributions" width="100%">
+<table>
+<tr>
+<td width="52%"><a href="https://wpschoolpress.com/"><img src="schoolpress.png" alt="WPSchoolPress"></a></td>
+<td><b><a href="https://wpschoolpress.com/">WPSchoolPress</a></b><br>Website for a WordPress school management system.</td>
+</tr>
+<tr>
+<td width="52%"><a href="https://wordpress.org/plugins/ozami-ai-chatbot/"><img src="chatbot.png" alt="Ozami AI Chatbot"></a></td>
+<td><b><a href="https://wordpress.org/plugins/ozami-ai-chatbot/">Ozami AI Chatbot</a></b><br>WordPress plugin that answers visitors from your own content.</td>
+</tr>
+<tr>
+<td width="52%"><a href="https://www.ozami.com.au/"><img src="ozami.png" alt="Ozami Technologies"></a></td>
+<td><b><a href="https://www.ozami.com.au/">Ozami Technologies</a></b><br>Company website.</td>
+</tr>
+</table>
 
-<a href="https://www.linkedin.com/in/dhaval9411/"><img src="contact.svg" alt="Have a project in mind? Message me on LinkedIn." width="100%"></a>
+Earlier: UI/UX and design systems for CrewMento, a corporate learning platform, and StepUp LMS, a WordPress plugin.
+
+## Tools
+
+<table>
+<tr>
+<td nowrap>🟦 <b>Frontend</b></td>
+<td><kbd>JavaScript</kbd> <kbd>React</kbd> <kbd>HTML5</kbd> <kbd>CSS3</kbd> <kbd>Tailwind</kbd> <kbd>Bootstrap</kbd> <kbd>Sass</kbd></td>
+</tr>
+<tr>
+<td nowrap>🟨 <b>Backend</b></td>
+<td><kbd>PHP</kbd> <kbd>Laravel</kbd> <kbd>Node.js</kbd></td>
+</tr>
+<tr>
+<td nowrap>⬛ <b>CMS &amp; commerce</b></td>
+<td><kbd>WordPress</kbd> <kbd>Shopify</kbd></td>
+</tr>
+<tr>
+<td nowrap>🟪 <b>Mobile</b></td>
+<td><kbd>Flutter</kbd></td>
+</tr>
+<tr>
+<td nowrap>🟧 <b>Data</b></td>
+<td><kbd>MySQL</kbd> <kbd>MongoDB</kbd> <kbd>Firebase</kbd></td>
+</tr>
+<tr>
+<td nowrap>⬜ <b>Design</b></td>
+<td><kbd>Figma</kbd> <kbd>Photoshop</kbd> <kbd>Illustrator</kbd></td>
+</tr>
+</table>
+
+## Contact
+
+I'm open to freelance work. The easiest way to reach me is [LinkedIn](https://www.linkedin.com/in/dhaval9411/).
